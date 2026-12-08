@@ -25,7 +25,7 @@ footer{background:var(--navy);color:#dce4eb;padding:35px 0}.foot{display:flex;ju
 <body>
 <header id="top">
  <div class="wrap">
-  <div class="topbar"><div class="brand">LONDON <span>✦</span> FAMILY ADVENTURE</div><nav><a href="#plan">Our plan</a><a href="#walk">City walk</a><a href="#daily-maps">Daily maps</a><a href="#highlights">Highlights</a><a href="#checklist">Checklist</a></nav></div>
+  <div class="topbar"><div class="brand">LONDON <span>✦</span> FAMILY ADVENTURE</div><nav><a href="#live-guide" id="guide-nav" hidden>29 Dec live guide</a><a href="#plan">Our plan</a><a href="#walk">City walk</a><a href="#daily-maps">Daily maps</a><a href="#highlights">Highlights</a><a href="#checklist">Checklist</a></nav></div>
   <div class="hero">
    <div><div class="eyebrow">A winter city break · 2026/27</div><h1>Our London<br>Family Adventure</h1><p>Big sights, magical moments and a little festive London sparkle. Here's our family trip plan, all in one place.</p><div class="date-pill">✦ 28 December 2026 — 2 January 2027</div></div>
    <div class="hero-art" aria-label="London at sunset with Big Ben, the Houses of Parliament, Tower Bridge, the London Eye, a red double-decker bus and a black cab"><img src="london-hero.jpg" alt="London skyline at sunset, with Big Ben, Tower Bridge, the London Eye, a red double-decker bus and a black cab"></div>
@@ -47,6 +47,33 @@ footer{background:var(--navy);color:#dce4eb;padding:35px 0}.foot{display:flex;ju
    <article class="day"><div class="date">Saturday · 2 January</div><h3>Time to head home</h3><p>Departure day. Leave enough time for checkout and your journey.</p><span class="status">Departure</span></article>
   </div>
  </div></section>
+
+ <section id="live-guide" hidden style="background:linear-gradient(135deg,#142b45,#274b64);color:#fff">
+  <div class="wrap">
+   <div class="section-head"><div><div class="kicker" style="color:#f2ce8b">Tuesday · 29 December 2026 · Today only</div><h2 style="color:#fff">Your London day guide</h2></div><p style="color:#d9e1e8">Follow the day in order. Your timed bookings stay fixed — leave a little buffer for travel and queues.</p></div>
+   <div style="background:#fffdf9;color:#1b2b3b;border-radius:20px;padding:24px;box-shadow:0 18px 50px #0003">
+    <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center"><strong style="color:#142b45;font:700 1.45rem Georgia,serif">Tuesday's schedule</strong><span class="status booked">29 December · locked day</span></div>
+    <div class="route" style="margin-bottom:4px">
+     <div class="stop"><div class="num">1</div><div><b>08:00 · Tower Bridge</b><small style="color:#687583">Start the morning here. Walk along the river, take photos and enjoy the bridge before the city gets busier. Allow around 30 minutes.</small></div></div>
+     <div class="stop"><div class="num">2</div><div><b>08:40 · Travel to the London Eye</b><small style="color:#687583">Walk along the Thames. It is roughly 40–45 minutes on foot; allow extra time if stopping for photos.</small></div></div>
+     <div class="stop"><div class="num">3</div><div><b>09:25 · London Eye</b><small style="color:#687583">See the wheel and enjoy the South Bank. This plan is for viewing from outside, not a booked ride.</small></div></div>
+     <div class="stop"><div class="num">4</div><div><b>09:45 · Walk to Big Ben</b><small style="color:#687583">Walk across Westminster Bridge — about 10 minutes.</small></div></div>
+     <div class="stop"><div class="num">5</div><div><b>10:00 · Big Ben & Parliament</b><small style="color:#687583">Take photos and see the Houses of Parliament. Keep this stop brief so you have time to reach your booking.</small></div></div>
+     <div class="stop"><div class="num">6</div><div><b>10:20 · Travel to the British Museum</b><small style="color:#687583">Take the Tube or a taxi from Westminster. Aim to arrive by 11:05, giving you time before entry.</small></div></div>
+     <div class="stop"><div class="num">7</div><div><b>11:20 · British Museum</b><small style="color:#687583">BOOKED. Explore highlights such as the Rosetta Stone, Egyptian mummies and the Great Court. Allow about 2–3 hours, but leave in time for the next museum.</small></div></div>
+     <div class="stop"><div class="num">8</div><div><b>14:30 · Travel to the Natural History Museum</b><small style="color:#687583">Use the Tube or a taxi to South Kensington. Check live directions and allow a travel buffer.</small></div></div>
+     <div class="stop"><div class="num">9</div><div><b>15:30 · Natural History Museum</b><small style="color:#687583">BOOKED entry. Head towards the Visions of Nature experience area and follow staff directions.</small></div></div>
+     <div class="stop"><div class="num">10</div><div><b>16:00 · Visions of Nature</b><small style="color:#687583">BOOKED. Enjoy your mixed-reality experience. Keep your confirmation handy.</small></div></div>
+    </div>
+    <div class="warning"><b>Important:</b> The morning route is ambitious. The walking times are estimates, not guaranteed arrival times. If you're running late, shorten the photo stops and use public transport or a taxi. Do not risk your 11:20 British Museum booking.</div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px">
+     <a class="text-link" href="https://www.google.com/maps/dir/?api=1&origin=Tower+Bridge%2C+London&destination=British+Museum%2C+London&waypoints=London+Eye%2C+London%7CBig+Ben%2C+London&travelmode=walking" target="_blank" rel="noopener">Open morning route ↗</a>
+     <a class="text-link" href="https://www.google.com/maps/dir/?api=1&origin=British+Museum%2C+London&destination=Natural+History+Museum%2C+London&travelmode=transit" target="_blank" rel="noopener">Open museum transfer ↗</a>
+    </div>
+   </div>
+  </div>
+ </section>
+
  <section id="walk" style="background:linear-gradient(135deg,#f0e9df 0%,#e9eee9 48%,#f4e8df 100%)"><div class="wrap">
   <div class="section-head"><div><div class="kicker">Tuesday · 29 December</div><h2>A London landmarks walk</h2></div><p>The three must-see London landmarks, followed by your booked museum visit.</p></div>
   <div class="walk-layout">
@@ -117,6 +144,14 @@ footer{background:var(--navy);color:#dce4eb;padding:35px 0}.foot{display:flex;ju
 <footer><div class="wrap foot"><div><strong>London Family Adventure ✦</strong><br><small>28 December 2026 — 2 January 2027</small></div><small>Made for our family · Have a brilliant trip!</small><a href="#top" style="color:#f2ce8b;text-decoration:none">Back to top ↑</a></div></footer>
 <script>
 (function(){
+ // Show the dedicated day guide only on 29 December in London time.
+ const guideDate = new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+ if(guideDate==='2026-12-29'){
+  const guide=document.getElementById('live-guide');
+  const guideNav=document.getElementById('guide-nav');
+  if(guide) guide.hidden=false;
+  if(guideNav) guideNav.hidden=false;
+ }
  const boxes=document.querySelectorAll('[data-save]');
  boxes.forEach(el=>{const k='london-trip-'+el.dataset.save;try{el.checked=localStorage.getItem(k)==='1'}catch(e){}el.addEventListener('change',()=>{try{localStorage.setItem(k,el.checked?'1':'0')}catch(e){}})});
  const notes=document.getElementById('notes'),saved=document.getElementById('saved');
